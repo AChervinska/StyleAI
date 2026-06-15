@@ -1,0 +1,1 @@
+Copy these files into src/: App.jsx, App.css, main.jsx, tryOnClient.js, and the whole assets folder.
